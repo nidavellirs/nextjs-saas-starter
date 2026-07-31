@@ -1,0 +1,48 @@
+{
+  "name": "nextjs-saas-starter",
+  "version": "1.0.0",
+  "description": "An opinionated, production-ready Next.js 16 + Tailwind v4 SaaS starter — landing page, dark mode, and typed UI components. Built by Nidavellirs.",
+  "private": false,
+  "license": "MIT",
+  "author": "Sumit Chouksey (https://nidavellirs.com)",
+  "homepage": "https://nidavellirs.com",
+  "keywords": [
+    "nextjs",
+    "nextjs-starter",
+    "saas",
+    "saas-starter",
+    "saas-boilerplate",
+    "tailwindcss",
+    "react",
+    "typescript",
+    "template",
+    "shadcn"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.42.2",
+    "lucide-react": "^1.25.0",
+    "next": "16.2.11",
+    "next-themes": "^0.4.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.11",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
