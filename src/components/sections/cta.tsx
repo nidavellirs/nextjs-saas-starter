@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { site } from "@/lib/site";
 
 export function CTA() {
   return (
@@ -13,9 +14,14 @@ export function CTA() {
           and yours to customize.
         </p>
         <div className="mt-8">
-          <Button size="lg">
+          <a
+            href={site.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={buttonVariants({ size: "lg" })}
+          >
             Get started <ArrowRight className="h-4 w-4" />
-          </Button>
+          </a>
         </div>
       </div>
     </section>

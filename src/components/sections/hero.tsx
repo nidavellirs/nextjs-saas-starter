@@ -1,5 +1,6 @@
 import { ArrowRight, Star } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { site } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -20,12 +21,22 @@ export function Hero() {
         </p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <Button size="lg">
+          <a
+            href={site.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={buttonVariants({ size: "lg" })}
+          >
             Get started <ArrowRight className="h-4 w-4" />
-          </Button>
-          <Button size="lg" variant="outline">
+          </a>
+          <a
+            href={site.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={buttonVariants({ size: "lg", variant: "outline" })}
+          >
             View on GitHub
-          </Button>
+          </a>
         </div>
       </div>
     </section>
